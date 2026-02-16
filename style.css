@@ -1,0 +1,331 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+
+span {
+    display: block;
+    block-size: auto;
+    margin-bottom: 10px;
+}
+
+a {
+    display: inline-block;
+    margin: 2px;
+    font-size: 13px;
+    margin-bottom: 10px;
+
+}
+
+.hero-button {
+    border-radius: 5px;
+    border-width: 10px;
+    border: 2px solid rgb(207, 207, 207);
+    background-color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+}
+
+p {
+    margin: 5px auto 5px auto;
+    color: rgb(134, 134, 134);
+    padding: 8px;
+    font-size: 14px;
+}
+
+blockquote {
+    color: rgb(134, 134, 134);
+    font-size: small;
+}
+
+h4 {
+    margin: 5px auto 5px auto;
+}
+
+img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+.header {
+    margin: auto;
+    width: 90%;
+
+}
+
+.hero {
+    width: 90%;
+    margin: auto;
+}
+
+.container {
+    width: 85%;
+    margin: 70px auto 70px auto;
+}
+
+.hero__content {
+    width: 48%;
+    float: left;
+    font: 400;
+    font-size: 23px;
+}
+
+.hero__image {
+    width: 30%;
+    float: left;
+    border-radius: 50px;
+    padding-left: 70px;
+
+}
+
+.clearfix {
+    clear: both;
+}
+
+.title {
+    width: 41%;
+    margin: auto;
+    font-size: larger;
+    text-align: center;
+}
+
+.benefit-cards {
+    margin: 50px auto 50px auto;
+    text-align: center;
+    width: 85%;
+}
+
+.card {
+    float: left;
+    width: 30%;
+    border: solid;
+    border-radius: 10px;
+    margin: 10px 10px;
+}
+
+.square {
+    border: solid transparent;
+    margin: 40px auto 40px auto;
+    width: 46px;
+    height: 46px;
+    border-radius: 8px;
+
+}
+
+.squareone {
+    margin: 10px auto 11px auto;
+    width: 26px;
+    height: 26px;
+    background-color: white;
+}
+
+.more-benefits {
+    width: 85%;
+    margin: auto;
+}
+
+.image {
+    float: left;
+    width: 49%;
+    margin: 55px auto 55px auto;
+    padding-left: 10px;
+}
+
+.content {
+    float: left;
+    width: 49%;
+    margin: 55px auto 55px auto;
+
+}
+
+.contenttype {
+
+    border-left: 4px solid black;
+    padding-left: 15px;
+
+}
+
+.reviews {
+    margin: 40px auto;
+    width: 85%;
+}
+
+.card-header {
+
+    padding: 5px;
+    margin: 10px;
+}
+
+.author-image {
+    float: left;
+    width: 45%;
+    text-align: center;
+
+}
+
+.author-info {
+    float: right;
+    width: 49%;
+    margin: 5px auto 5px auto;
+    font-size: small;
+    border: solid;
+    border-color: transparent;
+}
+
+.author-info p {
+    padding: 0;
+}
+
+.card-header img {
+    width: 60px;
+    border-radius: 60px;
+
+}
+
+.card-body {
+    padding-bottom: 20px;
+}
+
+.statistics {
+    text-align: center;
+    margin: 20px auto 20px auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background-color: #f2f6fb;
+    width: 80%;
+    height: 50px;
+    padding: 25px;
+}
+
+.statcontent {
+
+    width: 24%;
+    float: left;
+    overflow: auto;
+
+}
+
+.membership-form {
+    margin: 30px auto 30px auto;
+
+
+}
+
+input {
+    background-color: transparent;
+    border: 1px solid #d7d9dc;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+}
+
+select {
+    background-color: transparent;
+    border: 1px solid #d7d9dc;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+}
+
+textarea {
+    background-color: transparent;
+    border: 1px solid #d7d9dc;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    background-color: #f4f6fa;
+    margin: auto;
+    border-radius: 12px;
+    padding: 30px;
+    color: #364153;
+    width: 50%;
+}
+
+.first-name {
+    float: left;
+    width: 45%;
+    margin: 10px;
+    padding: 5px;
+}
+
+.last-name {
+    float: left;
+    width: 47%;
+    margin-top: 10px;
+    padding: 5px;
+    overflow: auto;
+}
+
+.email {
+    margin: 10px;
+    padding: 5px;
+}
+
+.phone {
+    margin: 10px;
+    padding: 5px;
+}
+
+.membership {
+    margin: 10px;
+    padding: 5px;
+
+}
+
+.fitness-goals {
+    margin: 10px;
+    padding: 5px;
+}
+
+.footer-info {
+    float: left;
+    width: 45%;
+}
+
+.quick-links {
+    float: left;
+    width: 23%;
+    margin-left: 30px;
+
+}
+
+.contact-info {
+    float: right;
+    width: 23%;
+}
+
+.footer {
+    color: white;
+    background-color: #101828;
+}
+
+.footer p {
+    padding: 0;
+    padding-bottom: 10px;
+    color: #6a7282;
+}
+
+.rights {
+    float: left;
+}
+
+.policies {
+    float: right;
+}
+
+.copyright {
+    border: none;
+    border-top: 2px solid #6a7282;
+}
+
+.copyright p,
+.copyright a {
+    font-size: 10px;
+}
